@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College TechFest Registration</title>
+</head>
+<body>
+    <h1>TechnoVista 2026 - Event Registration</h1>
+    <p>Join us for our annual inter-college technical and cultural festival! Fill out the form below to secure your spot.</p>
+    <hr>
+
+    <form action="#" method="post">
+        <label for="fullname">Participant Name:</label><br>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@college.edu" required><br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required><br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <label>Select Event Category:</label><br>
+        <input type="radio" id="coding" name="category" value="Coding" required>
+        <label for="coding">Hackathon & Coding</label><br>
+        <input type="radio" id="robotics" name="category" value="Robotics">
+        <label for="robotics">Robotics Challenge</label><br>
+        <input type="radio" id="gaming" name="category" value="Gaming">
+        <label for="gaming">E-Sports Tournament</label><br><br>
+
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I accept the event terms and conditions.</label><br><br>
+
+        <button type="submit">Submit Registration</button>
+        <button type="reset">Reset Form</button>
+    </form>
+</body>
+</html>

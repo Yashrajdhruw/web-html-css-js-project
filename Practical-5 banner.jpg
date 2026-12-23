@@ -1,0 +1,8 @@
+college-event-site/
+├── index.html
+├── css/
+│   └── style.css
+└── images/
+    └── banner.jpg   (Place any event banner image here)
+
+
